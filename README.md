@@ -1,6 +1,13 @@
 # Behold-a-Word
 
-This PHP & MySQL application is an MVP and a test version of a platform designed to collect, preserve, and popularize unique words we use daily — words that won't be found in dictionaries.
+**Live demo:** [beholdaword.atwebpages.com](http://beholdaword.atwebpages.com)
+Hosted on a free plan without HTTPS.
+
+![Behold a Word: four screens showing the My Words page, the profile editing page, the home page, and the word search page](docs/baw-screen.webp)
+
+**Tests:** [Playwright test suite](https://github.com/irUdalova/behold-a-word-playwright-tests)
+
+A platform for collecting everyday words you won't find in dictionaries. An MVP built with PHP and MySQL.
 
 ## Features
 
