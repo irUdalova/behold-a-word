@@ -1,7 +1,6 @@
 # Behold-a-Word
 
-**Live demo:** [beholdaword.atwebpages.com](http://beholdaword.atwebpages.com)
-Hosted on a free plan without HTTPS.
+**Live demo:** [beholdaword.atwebpages.com](http://beholdaword.atwebpages.com) (free hosting, no HTTPS)
 
 ![Behold a Word: four screens showing the My Words page, the profile editing page, the home page, and the word search page](docs/baw-screen.webp)
 
@@ -21,8 +20,10 @@ A platform for collecting everyday words you won't find in dictionaries. An MVP 
 - PHP (backend)
 - MySQL (database)
 - JavaScript (frontend)
+- HTML, CSS
+- Playwright + pytest (E2E tests, [separate repo](https://github.com/irUdalova/behold-a-word-playwright-tests))
 
-### Status & Future Updates
+## Status & Future Updates
 
 This project is currently in development, and new features are planned for future releases, including:
 
